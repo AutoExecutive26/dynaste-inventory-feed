@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T07:45:30.707140+00:00",
-  "count": 84,
+  "updated_at": "2026-11-30T19:35:02.732525+00:00",
+  "count": 83,
   "vehicles": [
     {
       "id": "ss-6224",
@@ -1413,38 +1413,6 @@
         "https://sunshineautobrokers.com/service/picture/36641/6050/5d17896f88bb184fc60be483b08302a04b89e8ed"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/6050"
-    },
-    {
-      "id": "ss-6205",
-      "title": "2015 Jeep Grand Cherokee Overland",
-      "year": 2015,
-      "make": "Jeep",
-      "model": "Grand Cherokee Overland",
-      "mileage": 114032,
-      "category": "SUVs",
-      "photos": [
-        "https://sunshineautobrokers.com/service/picture/36641/6205/0a7094272b0d6136e77e5863993294aa5c3cc9bc",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/1a4a2a464c24243907bc4763525c5c169cfa6b22",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/5f0d495daee01440b082ba626cc6ba3352ab5457",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/f2b93fa1cf252be5fd5bbea91d700eb932b8a75e",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/17ffc14dab831356c0e251921915aa88b49df901",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/63464f8b154666c0733ed91e9e6e255c84931e2b",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/9139182af4e66e6e0c7ce6ead3a9c2b085409eec",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/63d268a42985a0968d99556c869d462e3a3531d2",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/4189c8783dc7628396bcc9355f0d5ad92ad3db51",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/db348a357b3789066f7780969ce829a7d7cea770",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/7fcd0afdc641df5c4c1cffea8eee1d7717f49a1c",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/548f94f8a5c805a9fd75da2a0696811c17453c9e",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/8fd5d9a7d2ff489b039f296ce3264a31909733e6",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/02ad78cc4e77683e13e505634b41242ef5d7e5be",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/6309854bf55694d61c88b105c76473791f9eb66e",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/242b333fb5ed94b8b6fcd89d3e3cbf29beecb2a9",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/30f1ca72f3d9d62a2badecf4a330b00e6d36dd2b",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/0bd3ddd1be89c546f38447339f1e29fdbe8fb93f",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/4b20f338b7e52293804f53f7f4676047a224362f",
-        "https://sunshineautobrokers.com/service/picture/36641/6205/1007e16acbd970227bd43be18cdce610563bca19"
-      ],
-      "url": "https://sunshineautobrokers.com/legacy/view/6205"
     },
     {
       "id": "ss-5954",
