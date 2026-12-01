@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T02:30:59.614457+00:00",
-  "count": 83,
+  "updated_at": "2026-12-01T20:33:45.115726+00:00",
+  "count": 84,
   "vehicles": [
     {
       "id": "ss-6224",
@@ -94,6 +94,20 @@
         "https://sunshineautobrokers.com/service/picture/36641/6128/99c13e8252e2d16912e465017e455009af2e13df"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/6128"
+    },
+    {
+      "id": "ss-6230",
+      "title": "2018 Audi A4 Allroad 2.0T Premium Plus Quattro",
+      "year": 2018,
+      "make": "Audi",
+      "model": "A4 Allroad 2.0T Premium Plus Quattro",
+      "mileage": 70177,
+      "category": "Cars",
+      "photos": [
+        "https://sunshineautobrokers.com/service/picture/36641/6230/7c8bf892744e6b15fe93571af8da4f4cfcd3338f",
+        "https://sunshineautobrokers.com/service/picture/36641/6230/01c6c9de9ab994a29aa4973a3eca43c08224713b"
+      ],
+      "url": "https://sunshineautobrokers.com/legacy/view/6230"
     },
     {
       "id": "ss-6088",
