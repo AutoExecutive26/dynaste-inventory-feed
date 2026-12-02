@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T20:33:45.115726+00:00",
-  "count": 84,
+  "updated_at": "2026-12-02T14:47:51.681211+00:00",
+  "count": 83,
   "vehicles": [
     {
       "id": "ss-6224",
@@ -568,38 +568,6 @@
         "https://sunshineautobrokers.com/service/picture/36641/6039/925ce16b2f7e8803e8bf083dc6c473a42cf153eb"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/6039"
-    },
-    {
-      "id": "ss-5935",
-      "title": "2019 Chevrolet Equinox",
-      "year": 2019,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "mileage": 79633,
-      "category": "SUVs",
-      "photos": [
-        "https://sunshineautobrokers.com/service/picture/36641/5935/def29be941bf76b11153140902ca2e68e8658661",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/0e5ef34f5d0d20d1823bc257f2685c90267430a7",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/12408c96f802ec8ce0220f901e1cf1f85e6a6011",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/344d5455e381c3c929a774bd0b70397c319f02ce",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/fce400a231086c69d89d357e3b97db9ff29a8969",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/8db1ce493f9f83e70c33f5abe25c00a563e07aaf",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/2dac81b7a0c0dcb3a25db0bea094cb630b65fcef",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/56f1d7c7cd450b66ceab2b4fd807bc1b6f7b75b2",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/9a77c30827f75c3cb7f41f69abc979ea3977793c",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/acb8cb2456c4798dc1cf1aeab7380fcd8e517b00",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/849b8ce668d5a520d165469800d2055f72fbfc84",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/5e3408f29003c456376ae92e934a393270e7d0ca",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/e79f944d3f4149bfa82ac316f34b62ba3f9a76eb",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/008b17fed77ccfc1c45d83a47395c0a26a5bf73c",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/b48af5bc0294f185f89e61230bb643f5344ee118",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/e5d84300dd5c9ec9a5472fe65159c4201d84a161",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/835faa90cdc7b6820f124e01e207ea77619e397c",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/94005df70d53ad17213183d17d91a09ff3bba4d8",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/0f561f4699963a26ba0b8d76b099c00b9fbac589",
-        "https://sunshineautobrokers.com/service/picture/36641/5935/f17c5901f4c581e73bcf11d4aaf886c697a867f5"
-      ],
-      "url": "https://sunshineautobrokers.com/legacy/view/5935"
     },
     {
       "id": "ss-6162",
