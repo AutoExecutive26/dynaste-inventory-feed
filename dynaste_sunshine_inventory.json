@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T19:26:51.133388+00:00",
-  "count": 84,
+  "updated_at": "2026-12-06T01:45:55.443401+00:00",
+  "count": 88,
   "vehicles": [
     {
       "id": "ss-6224",
@@ -492,6 +492,19 @@
       "url": "https://sunshineautobrokers.com/legacy/view/6212"
     },
     {
+      "id": "ss-6235",
+      "title": "2015 Chevrolet Camaro LT Convertible – Red Hot & Ready for the Road!",
+      "year": 2015,
+      "make": "Chevrolet",
+      "model": "Camaro LT Convertible – Red Hot & Ready for the Road!",
+      "mileage": 78211,
+      "category": "Sports & Classics",
+      "photos": [
+        "https://sunshineautobrokers.com/service/picture/36641/6235/82530c6f4409551785216ac9f5d12fac351dd609"
+      ],
+      "url": "https://sunshineautobrokers.com/legacy/view/6235"
+    },
+    {
       "id": "ss-6109",
       "title": "2006 Chevrolet Cobalt",
       "year": 2006,
@@ -959,7 +972,7 @@
       "year": 2005,
       "make": "Dodge",
       "model": "Grand Caravan",
-      "mileage": 59090,
+      "mileage": 59136,
       "category": "Vans",
       "photos": [
         "https://sunshineautobrokers.com/service/picture/36641/6049/e2389a349b787f9a6c2a2f32b9e65f28708bf5ef",
@@ -1285,6 +1298,19 @@
         "https://sunshineautobrokers.com/service/picture/36641/6086/f42bd7450dc559ba097c32fe45de5fa32056afe7"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/6086"
+    },
+    {
+      "id": "ss-6236",
+      "title": "2009 Hummer H3T",
+      "year": 2009,
+      "make": "Hummer",
+      "model": "H3T",
+      "mileage": 171577,
+      "category": "Cars",
+      "photos": [
+        "https://sunshineautobrokers.com/service/picture/36641/6236/0746e0320f96286036e4e4d499a95921a1d5cb8d"
+      ],
+      "url": "https://sunshineautobrokers.com/legacy/view/6236"
     },
     {
       "id": "ss-6163",
@@ -2067,6 +2093,19 @@
       "url": "https://sunshineautobrokers.com/legacy/view/6051"
     },
     {
+      "id": "ss-6234",
+      "title": "2016 Toyota Camry LE – One Owner – Only 87K Miles!",
+      "year": 2016,
+      "make": "Toyota",
+      "model": "Camry LE – One Owner – Only 87K Miles!",
+      "mileage": 87471,
+      "category": "Cars",
+      "photos": [
+        "https://sunshineautobrokers.com/service/picture/36641/6234/c58305e545b1e26e08800bd65b516c6fb5510e6d"
+      ],
+      "url": "https://sunshineautobrokers.com/legacy/view/6234"
+    },
+    {
       "id": "ss-6155",
       "title": "2025 Toyota Camry SE Hybrid",
       "year": 2025,
@@ -2289,6 +2328,19 @@
         "https://sunshineautobrokers.com/service/picture/36641/5763/761e04e1d4dcd34365a60c328a8225b0795a7e25"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/5763"
+    },
+    {
+      "id": "ss-6237",
+      "title": "2016 Toyota Sienna",
+      "year": 2016,
+      "make": "Toyota",
+      "model": "Sienna",
+      "mileage": 140913,
+      "category": "Vans",
+      "photos": [
+        "https://sunshineautobrokers.com/service/picture/36641/6237/dc02dc1c7dd93dc2e5364440846ba0fa3ebd0f7f"
+      ],
+      "url": "https://sunshineautobrokers.com/legacy/view/6237"
     },
     {
       "id": "ss-6215",
