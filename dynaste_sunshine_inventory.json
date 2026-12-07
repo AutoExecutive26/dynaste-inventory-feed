@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T08:11:36.677842+00:00",
-  "count": 88,
+  "updated_at": "2026-12-07T19:56:23.127878+00:00",
+  "count": 87,
   "vehicles": [
     {
       "id": "ss-6224",
@@ -493,48 +493,16 @@
     },
     {
       "id": "ss-6235",
-      "title": "2015 Chevrolet Camaro LT Convertible – Red Hot & Ready for the Road!",
+      "title": "2015 Chevrolet Camaro LT Convertible\\",
       "year": 2015,
       "make": "Chevrolet",
-      "model": "Camaro LT Convertible – Red Hot & Ready for the Road!",
+      "model": "Camaro LT Convertible\\",
       "mileage": 78211,
       "category": "Sports & Classics",
       "photos": [
         "https://sunshineautobrokers.com/service/picture/36641/6235/82530c6f4409551785216ac9f5d12fac351dd609"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/6235"
-    },
-    {
-      "id": "ss-6122",
-      "title": "2006 Chevrolet Cobalt",
-      "year": 2006,
-      "make": "Chevrolet",
-      "model": "Cobalt",
-      "mileage": 129796,
-      "category": "Cars",
-      "photos": [
-        "https://sunshineautobrokers.com/service/picture/36641/6122/487e82815a868c45603406c7b2951383aaed5d9c",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/b2c9af0b7a5b9b75c9878931eec89b64d13f3b92",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/94e255c8f4915302a3ac4dc3962c179b843c6ea7",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/f0b15dafef4a5c2f9ac8d7cd58d56574ad8f3a63",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/f4308ddd0611840bd166fb822027906d8c5c4183",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/b4e32ac9dc17f8035ff35ebd1d21cbbe156040b6",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/ba9928c52a196fe18e912fae20e0bc18a2516055",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/55f791349bf1fd1fe52f140203f32bc5d475966c",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/fec5f5696ba0cb0e7a579cd71505a3fdee7208ec",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/73dab134632530bcfa47dac8896fdfc19a35aafc",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/5d9a1d000e259489e2aef9365b9db0ed00818cc6",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/cbc8aae9c64a0e1f341f071535c94d5e1205e106",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/12385fd45a494782cd0dcf3f3de8286625eab646",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/8c38533f431333dd7e0aee6fc69bb9986e03a360",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/ec0e4ba119a4e3b5c167e28fb2d1e1f693e0d0a8",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/27e0e1c520a579e8b26c6c99af54129e085f50ef",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/5213d5f4796c1bb12c82b7cb74dee1f1378ae9e2",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/3f27e73d4eec873333e48b757c7e925ea858619e",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/2bd557a5ab64b5a8fd9afc55e597a94da3edebb7",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/1910259dc1f69b6f668eb88e1c4df0afc0e0a8cc"
-      ],
-      "url": "https://sunshineautobrokers.com/legacy/view/6122"
     },
     {
       "id": "ss-6109",
@@ -567,6 +535,38 @@
         "https://sunshineautobrokers.com/service/picture/36641/6109/b50f74611935fcc6116a25b9de93dc82e1794cd9"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/6109"
+    },
+    {
+      "id": "ss-6122",
+      "title": "2006 Chevrolet Cobalt",
+      "year": 2006,
+      "make": "Chevrolet",
+      "model": "Cobalt",
+      "mileage": 129796,
+      "category": "Cars",
+      "photos": [
+        "https://sunshineautobrokers.com/service/picture/36641/6122/487e82815a868c45603406c7b2951383aaed5d9c",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/b2c9af0b7a5b9b75c9878931eec89b64d13f3b92",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/94e255c8f4915302a3ac4dc3962c179b843c6ea7",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/f0b15dafef4a5c2f9ac8d7cd58d56574ad8f3a63",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/f4308ddd0611840bd166fb822027906d8c5c4183",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/b4e32ac9dc17f8035ff35ebd1d21cbbe156040b6",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/ba9928c52a196fe18e912fae20e0bc18a2516055",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/55f791349bf1fd1fe52f140203f32bc5d475966c",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/fec5f5696ba0cb0e7a579cd71505a3fdee7208ec",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/73dab134632530bcfa47dac8896fdfc19a35aafc",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/5d9a1d000e259489e2aef9365b9db0ed00818cc6",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/cbc8aae9c64a0e1f341f071535c94d5e1205e106",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/12385fd45a494782cd0dcf3f3de8286625eab646",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/8c38533f431333dd7e0aee6fc69bb9986e03a360",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/ec0e4ba119a4e3b5c167e28fb2d1e1f693e0d0a8",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/27e0e1c520a579e8b26c6c99af54129e085f50ef",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/5213d5f4796c1bb12c82b7cb74dee1f1378ae9e2",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/3f27e73d4eec873333e48b757c7e925ea858619e",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/2bd557a5ab64b5a8fd9afc55e597a94da3edebb7",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/1910259dc1f69b6f668eb88e1c4df0afc0e0a8cc"
+      ],
+      "url": "https://sunshineautobrokers.com/legacy/view/6122"
     },
     {
       "id": "ss-6039",
@@ -1023,38 +1023,6 @@
         "https://sunshineautobrokers.com/service/picture/36641/5998/3ceea3127c01f202a2d4b81cfa897ac1f90537e6"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/5998"
-    },
-    {
-      "id": "ss-6022",
-      "title": "2017 Fiat 124 Spider",
-      "year": 2017,
-      "make": "Fiat",
-      "model": "124 Spider",
-      "mileage": 51585,
-      "category": "Sports & Classics",
-      "photos": [
-        "https://sunshineautobrokers.com/service/picture/36641/6022/d20e8161743bf84fbfb13e1714436313c89da94a",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/1d68c54915430adbd3f951d2b89796a7d6577433",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/5d03c45e34f5d87beb145bee90ee5ce2e0e57eb5",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/24af6a793bbf3cca9126bfbd2e0b6302d231056b",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/e9988e5c94ebbda51e19d9257a6a364e2d615ff6",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/697db44217adaf78366be4f9a58a366e5927bb96",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/8353f142ab8bb4f1fc64e9e90361bb4ec3d1e403",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/a1a335f66228d7506a4c693b92e39b6616e3c3e1",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/15f0977d48aafdec29bb6e3e952f33fcf2cc45e6",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/8224ea4d74cb4f56eaa3c32c89c554cff56b32da",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/3429131e9556ce7d9581dc36ead9f8640f0bc9fa",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/59736fdda2e52638d3c1d3d946955178fadd2ed9",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/5b1b914002d719facc332b9a4fcabd3a115bb3ad",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/743decef37d236d83391fb38dbfcb9e627630d9e",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/857be188d9f0334679701d3321d4a31ceb6a0bb3",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/1e5823a444c3d3c5df424b4a5870fe43a1fe95d8",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/8e17f5f60a96eae16fca1b46928ed62c2f661be9",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/cd953c2ad7a03b4097fc3dcd51dcf5c102d84434",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/e0b8aae9051d948ae88f264ebdf98b8cca084248",
-        "https://sunshineautobrokers.com/service/picture/36641/6022/06e9416e87828ebcc3e1060d7cc6c1b005306e41"
-      ],
-      "url": "https://sunshineautobrokers.com/legacy/view/6022"
     },
     {
       "id": "ss-3906",
@@ -2331,10 +2299,10 @@
     },
     {
       "id": "ss-6237",
-      "title": "2016 Toyota Sienna",
+      "title": "2016 Toyota Sienna LE 8-Passenger – Florida Vehicle – Excellent Service History!",
       "year": 2016,
       "make": "Toyota",
-      "model": "Sienna",
+      "model": "Sienna LE 8-Passenger – Florida Vehicle – Excellent Service History!",
       "mileage": 140913,
       "category": "Vans",
       "photos": [
