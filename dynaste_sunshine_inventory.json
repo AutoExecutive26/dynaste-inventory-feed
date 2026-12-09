@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:52:28.091585+00:00",
+  "updated_at": "2026-12-09T01:51:21.680059+00:00",
   "count": 92,
   "vehicles": [
     {
@@ -141,19 +141,6 @@
       "url": "https://sunshineautobrokers.com/legacy/view/6242"
     },
     {
-      "id": "ss-6241",
-      "title": "2019 Audi Q7",
-      "year": 2019,
-      "make": "Audi",
-      "model": "Q7",
-      "mileage": 112191,
-      "category": "SUVs",
-      "photos": [
-        "https://sunshineautobrokers.com/service/picture/36641/6241/85fedd564406d6810df373d4a2aa2fa985e5fdd4"
-      ],
-      "url": "https://sunshineautobrokers.com/legacy/view/6241"
-    },
-    {
       "id": "ss-6088",
       "title": "2021 Audi Q7 3.0T Quattro AWD Luxury SUV",
       "year": 2021,
@@ -184,6 +171,19 @@
         "https://sunshineautobrokers.com/service/picture/36641/6088/3db743f1afeafbc0b2221ba552cc002ba84c694d"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/6088"
+    },
+    {
+      "id": "ss-6241",
+      "title": "2019 Audi Q7 Premium Plus 3.0T quattro",
+      "year": 2019,
+      "make": "Audi",
+      "model": "Q7 Premium Plus 3.0T quattro",
+      "mileage": 112191,
+      "category": "SUVs",
+      "photos": [
+        "https://sunshineautobrokers.com/service/picture/36641/6241/85fedd564406d6810df373d4a2aa2fa985e5fdd4"
+      ],
+      "url": "https://sunshineautobrokers.com/legacy/view/6241"
     },
     {
       "id": "ss-6043",
