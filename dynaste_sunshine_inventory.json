@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T02:18:20.295048+00:00",
-  "count": 82,
+  "updated_at": "2026-12-10T19:57:41.152183+00:00",
+  "count": 81,
   "vehicles": [
     {
       "id": "ss-6224",
@@ -184,38 +184,6 @@
         "https://sunshineautobrokers.com/service/picture/36641/6241/85fedd564406d6810df373d4a2aa2fa985e5fdd4"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/6241"
-    },
-    {
-      "id": "ss-6043",
-      "title": "2020 Audi SQ5",
-      "year": 2020,
-      "make": "Audi",
-      "model": "SQ5",
-      "mileage": 88479,
-      "category": "SUVs",
-      "photos": [
-        "https://sunshineautobrokers.com/service/picture/36641/6043/829a5519b126b8ac6898e49728aa6aa42e0bf807",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/6ea94e1cf884772d5003e95b6f0322f5d7275367",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/774d371e904254a58c1448986dda08ed33036c14",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/eb5eb99b6b57e7fade93c00aef348b3856f02f9e",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/c0d37c1d5280fed6cf7d6061aecb88ddcb50a85d",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/d44e7890b723593bb41f8a45dcfe5f3e37d9b3b9",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/5672d60eeee600a3f4e2ce75cb68bef2584173c8",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/71f03dccf84ad11941a0ebc1093c0854b33be675",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/08b16daab8ec73f4934ca2f2c4bedfb49f222ed5",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/8761731a9a20c000550366f719386a7906fcd33f",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/50971aafcd12d96c02030dc99d88503daff5b3d7",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/1dff03652ac89fd314905de2169c022f6415ae9c",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/6de33afd8f80ac9a11a1b11770c2b852e7001b58",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/f335852c3e105907c76692d1154c16821a59c602",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/8715f99eac3d09932f7f3e34c2620ddb06b4b46d",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/d9988518d1593f8e9815aaa5033064e743dc7222",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/f7a3e6ca688efcca6285a7331588eb74013ffc66",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/184d1be67949b759b46667171d62f95a01b1f3e0",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/fcea5f1ad40ceb7e60bbe6be5f6e10681c05547c",
-        "https://sunshineautobrokers.com/service/picture/36641/6043/9ef418658c6488b4eb0ad66fae91344f59a5c1a2"
-      ],
-      "url": "https://sunshineautobrokers.com/legacy/view/6043"
     },
     {
       "id": "ss-5984",
