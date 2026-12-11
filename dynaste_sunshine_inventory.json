@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T02:12:45.138250+00:00",
+  "updated_at": "2026-12-11T08:24:37.753306+00:00",
   "count": 81,
   "vehicles": [
     {
@@ -129,10 +129,10 @@
     },
     {
       "id": "ss-6242",
-      "title": "2018 Audi A5",
+      "title": "2018 Audi A5 Sportback 2.0T quattro Premium Plus",
       "year": 2018,
       "make": "Audi",
-      "model": "A5",
+      "model": "A5 Sportback 2.0T quattro Premium Plus",
       "mileage": 76764,
       "category": "Cars",
       "photos": [
@@ -737,19 +737,6 @@
       "url": "https://sunshineautobrokers.com/legacy/view/6098"
     },
     {
-      "id": "ss-6240",
-      "title": "2013 Chevrolet Silverado 1500",
-      "year": 2013,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "mileage": 66311,
-      "category": "Trucks",
-      "photos": [
-        "https://sunshineautobrokers.com/service/picture/36641/6240/9b104450c09164efb0730d5e8f5c669d1a506e9e"
-      ],
-      "url": "https://sunshineautobrokers.com/legacy/view/6240"
-    },
-    {
       "id": "ss-5937",
       "title": "2021 Chevrolet Silverado 1500",
       "year": 2021,
@@ -780,6 +767,19 @@
         "https://sunshineautobrokers.com/service/picture/36641/5937/effd7671cad4c69ddd65f7ca4a06857a1b8c9c24"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/5937"
+    },
+    {
+      "id": "ss-6240",
+      "title": "2013 Chevrolet Silverado 1500 LTZ Crew Cab 5.3L V8",
+      "year": 2013,
+      "make": "Chevrolet",
+      "model": "Silverado 1500 LTZ Crew Cab 5.3L V8",
+      "mileage": 66311,
+      "category": "Trucks",
+      "photos": [
+        "https://sunshineautobrokers.com/service/picture/36641/6240/9b104450c09164efb0730d5e8f5c669d1a506e9e"
+      ],
+      "url": "https://sunshineautobrokers.com/legacy/view/6240"
     },
     {
       "id": "ss-5786",
