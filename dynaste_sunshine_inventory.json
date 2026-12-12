@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T08:24:37.753306+00:00",
-  "count": 81,
+  "updated_at": "2026-12-12T08:10:07.164909+00:00",
+  "count": 83,
   "vehicles": [
     {
       "id": "ss-6224",
@@ -390,6 +390,38 @@
       "url": "https://sunshineautobrokers.com/legacy/view/6090"
     },
     {
+      "id": "ss-6129",
+      "title": "2010 Cadillac SRX",
+      "year": 2010,
+      "make": "Cadillac",
+      "model": "SRX",
+      "mileage": 73011,
+      "category": "SUVs",
+      "photos": [
+        "https://sunshineautobrokers.com/service/picture/36641/6129/5185643567fa7004fe13ad97709f209951757cf9",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/fff9c1abe31d04fa0e9f78cef3316cea92ac78e7",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/73141a21991b04e34201c61cd112d65311cfb73e",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/bee1130d2623b785bd807d8cbb6b1de974cf4637",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/92639fe52201817299556e86eed6c561a44e73fa",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/41d6eaf3c706ad3a7f7b267819ac446d36d8a809",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/ecda9a910c779bb3ee30590d62961ea9a631af02",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/a3065e8e444fd082d16c2d2b5c0f8c05b98d68d1",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/6f255dc42c9026fcc4d8111d97cdf4190d8c83f5",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/b0faeb8b90e3c0bc607e6f89c64b7eb2fa74638f",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/876c05d8306ace676c7b10c20a9867702fd1deaf",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/6d2179dbfab981b6f89e04ea8956aeadd5b04f36",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/40579df59b295619c9d4d0c3805929bb4f5c1367",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/74d57a81c19a5ff3a265eef5748b17cdf91fdc8f",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/f2139bd0fcad783eb7393bb02d7a51cbea388545",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/6c6722aea86124344fb629851bae0c578ecc52ea",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/9a90855b2d0ceb542a29939a688ffde698ff0b9c",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/fab0fc4faab7de697f4d0ef86b81acfe81614a7d",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/cbf0da1feb18ea116e3b158843930ffeec063ca2",
+        "https://sunshineautobrokers.com/service/picture/36641/6129/dd5aab4f691eba58c797f3cc7a2830036f38f656"
+      ],
+      "url": "https://sunshineautobrokers.com/legacy/view/6129"
+    },
+    {
       "id": "ss-6212",
       "title": "2019 Cadillac XTS Premium Luxury AWD",
       "year": 2019,
@@ -435,38 +467,6 @@
       "url": "https://sunshineautobrokers.com/legacy/view/6235"
     },
     {
-      "id": "ss-6122",
-      "title": "2006 Chevrolet Cobalt",
-      "year": 2006,
-      "make": "Chevrolet",
-      "model": "Cobalt",
-      "mileage": 129796,
-      "category": "Cars",
-      "photos": [
-        "https://sunshineautobrokers.com/service/picture/36641/6122/487e82815a868c45603406c7b2951383aaed5d9c",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/b2c9af0b7a5b9b75c9878931eec89b64d13f3b92",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/94e255c8f4915302a3ac4dc3962c179b843c6ea7",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/f0b15dafef4a5c2f9ac8d7cd58d56574ad8f3a63",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/f4308ddd0611840bd166fb822027906d8c5c4183",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/b4e32ac9dc17f8035ff35ebd1d21cbbe156040b6",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/ba9928c52a196fe18e912fae20e0bc18a2516055",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/55f791349bf1fd1fe52f140203f32bc5d475966c",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/fec5f5696ba0cb0e7a579cd71505a3fdee7208ec",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/73dab134632530bcfa47dac8896fdfc19a35aafc",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/5d9a1d000e259489e2aef9365b9db0ed00818cc6",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/cbc8aae9c64a0e1f341f071535c94d5e1205e106",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/12385fd45a494782cd0dcf3f3de8286625eab646",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/8c38533f431333dd7e0aee6fc69bb9986e03a360",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/ec0e4ba119a4e3b5c167e28fb2d1e1f693e0d0a8",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/27e0e1c520a579e8b26c6c99af54129e085f50ef",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/5213d5f4796c1bb12c82b7cb74dee1f1378ae9e2",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/3f27e73d4eec873333e48b757c7e925ea858619e",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/2bd557a5ab64b5a8fd9afc55e597a94da3edebb7",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/1910259dc1f69b6f668eb88e1c4df0afc0e0a8cc"
-      ],
-      "url": "https://sunshineautobrokers.com/legacy/view/6122"
-    },
-    {
       "id": "ss-6109",
       "title": "2006 Chevrolet Cobalt",
       "year": 2006,
@@ -497,6 +497,38 @@
         "https://sunshineautobrokers.com/service/picture/36641/6109/b50f74611935fcc6116a25b9de93dc82e1794cd9"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/6109"
+    },
+    {
+      "id": "ss-6122",
+      "title": "2006 Chevrolet Cobalt",
+      "year": 2006,
+      "make": "Chevrolet",
+      "model": "Cobalt",
+      "mileage": 129796,
+      "category": "Cars",
+      "photos": [
+        "https://sunshineautobrokers.com/service/picture/36641/6122/487e82815a868c45603406c7b2951383aaed5d9c",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/b2c9af0b7a5b9b75c9878931eec89b64d13f3b92",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/94e255c8f4915302a3ac4dc3962c179b843c6ea7",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/f0b15dafef4a5c2f9ac8d7cd58d56574ad8f3a63",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/f4308ddd0611840bd166fb822027906d8c5c4183",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/b4e32ac9dc17f8035ff35ebd1d21cbbe156040b6",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/ba9928c52a196fe18e912fae20e0bc18a2516055",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/55f791349bf1fd1fe52f140203f32bc5d475966c",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/fec5f5696ba0cb0e7a579cd71505a3fdee7208ec",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/73dab134632530bcfa47dac8896fdfc19a35aafc",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/5d9a1d000e259489e2aef9365b9db0ed00818cc6",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/cbc8aae9c64a0e1f341f071535c94d5e1205e106",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/12385fd45a494782cd0dcf3f3de8286625eab646",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/8c38533f431333dd7e0aee6fc69bb9986e03a360",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/ec0e4ba119a4e3b5c167e28fb2d1e1f693e0d0a8",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/27e0e1c520a579e8b26c6c99af54129e085f50ef",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/5213d5f4796c1bb12c82b7cb74dee1f1378ae9e2",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/3f27e73d4eec873333e48b757c7e925ea858619e",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/2bd557a5ab64b5a8fd9afc55e597a94da3edebb7",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/1910259dc1f69b6f668eb88e1c4df0afc0e0a8cc"
+      ],
+      "url": "https://sunshineautobrokers.com/legacy/view/6122"
     },
     {
       "id": "ss-6039",
@@ -2125,6 +2157,36 @@
         "https://sunshineautobrokers.com/service/picture/36641/6215/ea80c1f13e2a6f2db961b29975a6ee133ba2749a"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/6215"
+    },
+    {
+      "id": "ss-6176",
+      "title": "2009 Toyota Tacoma",
+      "year": 2009,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "mileage": 221997,
+      "category": "Trucks",
+      "photos": [
+        "https://sunshineautobrokers.com/service/picture/36641/6176/a15faa60892f1c7d77eb6aefeeb8d4d0f4d2c1bf",
+        "https://sunshineautobrokers.com/service/picture/36641/6176/f565cb9df87098a86ec9564b558adfb5abdd53a3",
+        "https://sunshineautobrokers.com/service/picture/36641/6176/a4a22e3fa9a3ab3eb28ce44b4528f2ac493b6e92",
+        "https://sunshineautobrokers.com/service/picture/36641/6176/6d4beb58542ced93f0e3ed05046a188cfc0c2301",
+        "https://sunshineautobrokers.com/service/picture/36641/6176/8cb69e02cfd4dd27390d1bbc448c1a7b322e6f4d",
+        "https://sunshineautobrokers.com/service/picture/36641/6176/eac411893332375d621d9d4e23277b494954e7dc",
+        "https://sunshineautobrokers.com/service/picture/36641/6176/e0bd93767217e71614926614691a88fc6689c952",
+        "https://sunshineautobrokers.com/service/picture/36641/6176/cbbc92af7c204bcfa0065e8a95b414f037c48bc7",
+        "https://sunshineautobrokers.com/service/picture/36641/6176/794ce0fb554a7aa0fc7ab016142ac52eda9650f4",
+        "https://sunshineautobrokers.com/service/picture/36641/6176/9717e7f56bf07fa1f5a7fad304272814ff4ae568",
+        "https://sunshineautobrokers.com/service/picture/36641/6176/de4435770c6927e64286c3fd499c133534720283",
+        "https://sunshineautobrokers.com/service/picture/36641/6176/772a1447e14d4572e4f0c5400c5b50f5f45c1d4d",
+        "https://sunshineautobrokers.com/service/picture/36641/6176/3b8535172d69daafe2b7be86c28fa994dc6c1b47",
+        "https://sunshineautobrokers.com/service/picture/36641/6176/a0c675e32de30be3006b98d80bd2de2d39b4352a",
+        "https://sunshineautobrokers.com/service/picture/36641/6176/98f8bcd18db94aca1225acce62b4676856b678e7",
+        "https://sunshineautobrokers.com/service/picture/36641/6176/efc8d251734b42c1d9b1533b0fea15f6423f6d6e",
+        "https://sunshineautobrokers.com/service/picture/36641/6176/6fd5c44963266eadc2f332fac02e70cc782d6926",
+        "https://sunshineautobrokers.com/service/picture/36641/6176/39cba245723d2af8cd5f49c2bf38bba4f526c458"
+      ],
+      "url": "https://sunshineautobrokers.com/legacy/view/6176"
     },
     {
       "id": "ss-6066",
