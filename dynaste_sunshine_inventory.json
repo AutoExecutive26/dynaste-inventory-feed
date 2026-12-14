@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:45:10.830419+00:00",
+  "updated_at": "2026-12-14T19:52:50.518775+00:00",
   "count": 84,
   "vehicles": [
     {
@@ -2254,14 +2254,33 @@
     },
     {
       "id": "ss-6232",
-      "title": "2019 Volkswagen Atlas",
+      "title": "2019 Volkswagen Atlas SEL Premium 4MOTION V6",
       "year": 2019,
       "make": "Volkswagen",
-      "model": "Atlas",
+      "model": "Atlas SEL Premium 4MOTION V6",
       "mileage": 122271,
       "category": "Cars",
       "photos": [
-        "https://sunshineautobrokers.com/service/picture/36641/6232/16a2313ff82c8cc92e9f67ea1cb58927c4e74601"
+        "https://sunshineautobrokers.com/service/picture/36641/6232/d582ee295d8dc3243e8bc014851ba37974d06b5b",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/ae8edbace4b3b3a34122682290d6c5d7ef1a5c08",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/363317025b3ade3ed754df1a56a52e32997b7210",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/c93ba646d8cf4440fd8a4516cd37ed0dedbd9d23",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/c1cf569291c1c30cfd7f894d13d26e04b90fd76e",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/af1269ca1ace56ec70459f74e708bf658796830d",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/7affaceb164a8b671acd59250fc5430b94ae14ca",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/c103695fcc09119d9e7115b66dd2e9124450f56b",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/504a948b1988257c62fba8cbc883c93759f0db6e",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/9e77079c2e06e6d9f1b641ad54d06c5f401613dc",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/8754275a36ae8a794a323109aaab70ec1582fc56",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/4ad67397ea4f99aa92d6a1d538f38f25f5c32b27",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/8ed48c03fed3eaef7feac79ea2663c7c1a5123f5",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/ee94679728e80236c94010e1f4494eb2b29d159d",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/8f3d00538ea08897170505d5e3f283903daa9218",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/a445b5461706fe6bbef703cd8805e03efda9fcf6",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/015ddb0f700a10f7f94f64dd9e3af9fd819927e4",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/18f758225ff2a7549db155b8ee95a38b0e60e233",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/d7ee866cf2eca968072f678264a6259612b98536",
+        "https://sunshineautobrokers.com/service/picture/36641/6232/80e93760428f901be9534f7fd5821d039091b2a7"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/6232"
     },
