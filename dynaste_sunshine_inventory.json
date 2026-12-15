@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T19:52:50.518775+00:00",
-  "count": 84,
+  "updated_at": "2026-12-15T02:10:31.879714+00:00",
+  "count": 85,
   "vehicles": [
     {
       "id": "ss-6224",
@@ -388,6 +388,38 @@
         "https://sunshineautobrokers.com/service/picture/36641/6090/c65a4649da4e670f69a37a3a6a0ef8ba7d06f6af"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/6090"
+    },
+    {
+      "id": "ss-6089",
+      "title": "2018 Cadillac Escalade",
+      "year": 2018,
+      "make": "Cadillac",
+      "model": "Escalade",
+      "mileage": 111942,
+      "category": "SUVs",
+      "photos": [
+        "https://sunshineautobrokers.com/service/picture/36641/6089/f84106db2f71581920330cc013b139a43f4b5168",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/bcf220bf5337b37174770aae4cbd884c4c007aaf",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/3289e52365f15dad8facefdae518e27d60c6cae8",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/9a2fa63af5b1dc67aa564331af118e6038d61c58",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/9f366d5446ac500b2f242b3a1fa03618a9711e89",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/e5e12c6dbe10d2ce8b19f4fb00fd569347529ce6",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/1fd97e744d347f2869e6b83107f9978c0a6a98a5",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/fa9a482c9788bdfe465dd6d449b370fbb69fd4d6",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/b2e62432bfa7b1cc6c2653030563bd10b4fec18f",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/9a80b03ac9b509329ba61fcaa23a80ef660547be",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/8896275e311ed772d95a9fde871494919d1742df",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/b382aa7119a406a94887095f6be88e77c2475266",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/33cbda30a952d3d844f99ea2f33285f5ebf0405d",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/67db4e016f5797687cafa9a23f7911f9818720df",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/13380899bf76568e363567f5e936fd0780de7a26",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/c61c8caf1a4771c05ad4f6b8fd28a7bc0092cf05",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/9cf7f047165e384d289c61265eaf6f48ed186d42",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/2f1f62a0ad55e4d818c813d36afef28e65086a0c",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/c7689e9ef3a9aa7e4158dd24f9ad37e90ed30f6f",
+        "https://sunshineautobrokers.com/service/picture/36641/6089/9d246cf166e8dc419ee320f90b8b0ddb690b108c"
+      ],
+      "url": "https://sunshineautobrokers.com/legacy/view/6089"
     },
     {
       "id": "ss-6129",
