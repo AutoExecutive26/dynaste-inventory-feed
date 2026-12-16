@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T02:10:31.879714+00:00",
-  "count": 85,
+  "updated_at": "2026-12-16T01:38:38.559961+00:00",
+  "count": 88,
   "vehicles": [
     {
       "id": "ss-6224",
@@ -248,6 +248,38 @@
         "https://sunshineautobrokers.com/service/picture/36641/6044/6caa00230400124c7a3930214d4f3a370280d757"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/6044"
+    },
+    {
+      "id": "ss-6244",
+      "title": "2019 Buick Encore Preferred",
+      "year": 2019,
+      "make": "Buick",
+      "model": "Encore Preferred",
+      "mileage": 34461,
+      "category": "Cars",
+      "photos": [
+        "https://sunshineautobrokers.com/service/picture/36641/6244/50061023ab0f592fc59055fa7065d318e4e1be43",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/1de8a41960fa5bd526469c3a0594c17cd62e9867",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/79f9a93f314e59d71d70930b52d6245fcf6744af",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/0a38686a6bda4a1b03a34dc8b8692a5b07c7c404",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/c61a7a283ba3c433b6ff7897ca42c7073a38a7f8",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/3ab855c6811ce0e00f51c6aaa537d06695385553",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/e458e5549ccdd58d7363b0259ad189bf2b072ee3",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/24e34bfca9d0f93d78d818f0f5c700b13ec620b9",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/1e81b1784a4f01c3d3a294cf8474ae15f44475d6",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/c8303b4f1bdf4498f09cf96cc3df97085a07cf14",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/346828f32ad78e5f9d91266a9f4ef9270db6372f",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/8b458d8edc3ffd514ca3a751e09df1bd36337cf9",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/698feee71cd5c28922f17efb7a9015cfbaca32fb",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/42272c4925ee5ff58462a4d9e8f9a29d113d4821",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/4478a70e32ec68ed5ca4a351540d22a6a8c99720",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/53a72b089176ecb643509d9190629d038c48d2d8",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/5a6af6912eedd34d30f5ff0b9ed0407289c862c5",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/27edff9bc56d93fbffcdc0daa8115ee5f9ed0ae5",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/ad593aaef5ec350804eaebfb3465af9fe6627910",
+        "https://sunshineautobrokers.com/service/picture/36641/6244/dbf97e9463a6ee5767fde778613b5eb77e926c30"
+      ],
+      "url": "https://sunshineautobrokers.com/legacy/view/6244"
     },
     {
       "id": "ss-6204",
@@ -499,38 +531,6 @@
       "url": "https://sunshineautobrokers.com/legacy/view/6235"
     },
     {
-      "id": "ss-6122",
-      "title": "2006 Chevrolet Cobalt",
-      "year": 2006,
-      "make": "Chevrolet",
-      "model": "Cobalt",
-      "mileage": 129796,
-      "category": "Cars",
-      "photos": [
-        "https://sunshineautobrokers.com/service/picture/36641/6122/487e82815a868c45603406c7b2951383aaed5d9c",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/b2c9af0b7a5b9b75c9878931eec89b64d13f3b92",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/94e255c8f4915302a3ac4dc3962c179b843c6ea7",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/f0b15dafef4a5c2f9ac8d7cd58d56574ad8f3a63",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/f4308ddd0611840bd166fb822027906d8c5c4183",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/b4e32ac9dc17f8035ff35ebd1d21cbbe156040b6",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/ba9928c52a196fe18e912fae20e0bc18a2516055",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/55f791349bf1fd1fe52f140203f32bc5d475966c",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/fec5f5696ba0cb0e7a579cd71505a3fdee7208ec",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/73dab134632530bcfa47dac8896fdfc19a35aafc",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/5d9a1d000e259489e2aef9365b9db0ed00818cc6",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/cbc8aae9c64a0e1f341f071535c94d5e1205e106",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/12385fd45a494782cd0dcf3f3de8286625eab646",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/8c38533f431333dd7e0aee6fc69bb9986e03a360",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/ec0e4ba119a4e3b5c167e28fb2d1e1f693e0d0a8",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/27e0e1c520a579e8b26c6c99af54129e085f50ef",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/5213d5f4796c1bb12c82b7cb74dee1f1378ae9e2",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/3f27e73d4eec873333e48b757c7e925ea858619e",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/2bd557a5ab64b5a8fd9afc55e597a94da3edebb7",
-        "https://sunshineautobrokers.com/service/picture/36641/6122/1910259dc1f69b6f668eb88e1c4df0afc0e0a8cc"
-      ],
-      "url": "https://sunshineautobrokers.com/legacy/view/6122"
-    },
-    {
       "id": "ss-6109",
       "title": "2006 Chevrolet Cobalt",
       "year": 2006,
@@ -561,6 +561,38 @@
         "https://sunshineautobrokers.com/service/picture/36641/6109/b50f74611935fcc6116a25b9de93dc82e1794cd9"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/6109"
+    },
+    {
+      "id": "ss-6122",
+      "title": "2006 Chevrolet Cobalt",
+      "year": 2006,
+      "make": "Chevrolet",
+      "model": "Cobalt",
+      "mileage": 129796,
+      "category": "Cars",
+      "photos": [
+        "https://sunshineautobrokers.com/service/picture/36641/6122/487e82815a868c45603406c7b2951383aaed5d9c",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/b2c9af0b7a5b9b75c9878931eec89b64d13f3b92",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/94e255c8f4915302a3ac4dc3962c179b843c6ea7",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/f0b15dafef4a5c2f9ac8d7cd58d56574ad8f3a63",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/f4308ddd0611840bd166fb822027906d8c5c4183",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/b4e32ac9dc17f8035ff35ebd1d21cbbe156040b6",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/ba9928c52a196fe18e912fae20e0bc18a2516055",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/55f791349bf1fd1fe52f140203f32bc5d475966c",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/fec5f5696ba0cb0e7a579cd71505a3fdee7208ec",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/73dab134632530bcfa47dac8896fdfc19a35aafc",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/5d9a1d000e259489e2aef9365b9db0ed00818cc6",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/cbc8aae9c64a0e1f341f071535c94d5e1205e106",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/12385fd45a494782cd0dcf3f3de8286625eab646",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/8c38533f431333dd7e0aee6fc69bb9986e03a360",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/ec0e4ba119a4e3b5c167e28fb2d1e1f693e0d0a8",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/27e0e1c520a579e8b26c6c99af54129e085f50ef",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/5213d5f4796c1bb12c82b7cb74dee1f1378ae9e2",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/3f27e73d4eec873333e48b757c7e925ea858619e",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/2bd557a5ab64b5a8fd9afc55e597a94da3edebb7",
+        "https://sunshineautobrokers.com/service/picture/36641/6122/1910259dc1f69b6f668eb88e1c4df0afc0e0a8cc"
+      ],
+      "url": "https://sunshineautobrokers.com/legacy/view/6122"
     },
     {
       "id": "ss-6039",
@@ -908,6 +940,38 @@
         "https://sunshineautobrokers.com/service/picture/36641/6225/4f26b4e9be512a8b17f49bde25559c0a4e80f270"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/6225"
+    },
+    {
+      "id": "ss-6114",
+      "title": "2014 Chrysler 300",
+      "year": 2014,
+      "make": "Chrysler",
+      "model": "300",
+      "mileage": 67762,
+      "category": "Cars",
+      "photos": [
+        "https://sunshineautobrokers.com/service/picture/36641/6114/b071a719c48177383a61f6dc6d3b46689c01bdb9",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/5f5fc97f78bbb0b92e6691bbea18423201ef9e1d",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/fa85f6e81ea7a7d82fdb269ac781457326348643",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/99df112e6e97f674443026ec4183f0bdca726574",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/79c4af9ee724d556b992ca83d5a9f18b07450754",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/5e6ca5653b2c77ec1d1df380230d6f468d6d3310",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/47c6483a452bef77bd6f1d0542f8f03fc39c8fc8",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/9517286077263e38f5ea6bec3d06f9f85ac7b075",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/a23c7373592ffc112eabe6ee36cb59e1291203eb",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/f0e9082a165551ac11da0257c1ae503230485eb0",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/20d838411aa095585430bb31b95bfd94ffa83ea0",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/97b99eeb81577ece503784f1acff2b3f44c208e0",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/1f076d94a47c327467b79101a26970cf3af6c1fa",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/7f82ed886ac7d1410ef9fbf3a31c121ec67b37c8",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/23c3a65f2b44e494eb5d4154597e6be754058ca8",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/afe1ddea0123979b7c37322ec26ec363ce68b364",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/3eb11f05bcd183367f60898bcf7ca91954a8b315",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/9a787dfdd45b8c33d0d114cd2e2074765508c066",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/a098081494407195da3ddd62a1c76d07f6c269ee",
+        "https://sunshineautobrokers.com/service/picture/36641/6114/d418be7b2963cb2f0cfd06495e2a85b91fab9d4b"
+      ],
+      "url": "https://sunshineautobrokers.com/legacy/view/6114"
     },
     {
       "id": "ss-5951",
@@ -2315,6 +2379,17 @@
         "https://sunshineautobrokers.com/service/picture/36641/6232/80e93760428f901be9534f7fd5821d039091b2a7"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/6232"
+    },
+    {
+      "id": "ss-6243",
+      "title": "2024 Volkswagen GTI",
+      "year": 2024,
+      "make": "Volkswagen",
+      "model": "GTI",
+      "mileage": 35781,
+      "category": "Cars",
+      "photos": [],
+      "url": "https://sunshineautobrokers.com/legacy/view/6243"
     },
     {
       "id": "ss-6084",
