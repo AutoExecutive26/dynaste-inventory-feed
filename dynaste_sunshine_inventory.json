@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T01:30:48.031680+00:00",
-  "count": 86,
+  "updated_at": "2026-12-18T19:16:52.805423+00:00",
+  "count": 88,
   "vehicles": [
     {
       "id": "ss-6224",
@@ -136,7 +136,26 @@
       "mileage": 76764,
       "category": "Cars",
       "photos": [
-        "https://sunshineautobrokers.com/service/picture/36641/6242/9dce6645ceec6c3b43a89a6319815ea17a669762"
+        "https://sunshineautobrokers.com/service/picture/36641/6242/ab1b7599988b19295347d7bfaf2fcd03c4329dc1",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/e82665cd263435ce8ac82dc95e1e7da147fd11c9",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/9e0ecfd621d015cb4031b4c3c48c1ac83d6d08da",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/5a74167364494e4652ffe0fcc252d189198383f6",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/1cff4f3d7884e340f4616e498df4e5683f6392ba",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/97c360687905c72bbc4226ff41049f5483ba1542",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/e6bad6c3bfdf9bed9b3c0cf00f494dd728374d18",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/c4aa16b95e3b7e15eea7b1e1810d0c11f5eb3fbd",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/c9b38326aad4fc2707b8875abc46bd91be83e371",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/04860cb7286dd1be57c26be7a321ddcf1d268df6",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/395af02a7084ad24aff69d641a4c35c65f8d4710",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/02f7db38ae7041d338e24c694bb96b192c24497e",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/057f7232df9eb0f81bf1984639b533e8f6bff8b2",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/751db2cf5d383d9d5396154bbc9fa7c73416450e",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/439bd769d365826214594eafffd42c5c5aed9ca5",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/5095561ca8e1671c7fec1ad995322d189cf5ca00",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/b1f3ed6d5c5b9b0c8b22ece62adda9efd65e8617",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/eca41aa12a7c7e383651a4a501023cb98637bce6",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/e354ed30589bbff86c8b9c78c65b18bc07eb730b",
+        "https://sunshineautobrokers.com/service/picture/36641/6242/ba815b9cbf8df55e3b99a4b487b930147300c602"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/6242"
     },
@@ -181,7 +200,26 @@
       "mileage": 112191,
       "category": "SUVs",
       "photos": [
-        "https://sunshineautobrokers.com/service/picture/36641/6241/85fedd564406d6810df373d4a2aa2fa985e5fdd4"
+        "https://sunshineautobrokers.com/service/picture/36641/6241/849242c70cbb11474e4f959622c0acb4604c22e1",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/3671060e139dc0d194c9fbce23ac72606acec47c",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/758c76ef3af39690d20839054b7ac723fbd81f42",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/a550c8ce6044429916ae354ca5953ccbf2b0335e",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/602a1d9bf9eafbb912c04bc990f79efba29ace33",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/8dbb4971f263fc728fd0bb83a6d09d0e3f5904ac",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/e680173f4d2d886e58a1bb1bd364e0152180d24d",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/f330c8b0a45f2fde7d48b21eb45d55da6c9a3cfa",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/5d46cbde75e66bfefcd4058ea2d0396ca0cc6837",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/67e6ae344bcb4363505e84781e3eab263eb73fc9",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/fb5d12bb890c960b53809096ef8a62c60d2668ad",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/c0b51a0ec2b04a753e8a007e1b437257a2c6bc18",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/db160df5a7930e1e0af191d56a340309594c9009",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/9470a84cb87f3b2ed6ec4d59ac15e7406cafda90",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/83715adfdd14a878e1920a4a9e59c5960f44e0ea",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/d902063d9269a5bea22a34c4ecef29a57b39b5d3",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/801c2513eff4735d546cfaaf273873ef65d0d392",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/27efed40a96dfa11202b02ebfca8a3df91442532",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/9c53715cedc6e0819d7460aee0430941428f3a74",
+        "https://sunshineautobrokers.com/service/picture/36641/6241/61bf4f0d3a126b6fd826f3a630b05f5a169a76ed"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/6241"
     },
@@ -1728,6 +1766,17 @@
       "url": "https://sunshineautobrokers.com/legacy/view/5866"
     },
     {
+      "id": "ss-6246",
+      "title": "2013 Mercedes-Benz S Class",
+      "year": 2013,
+      "make": "Mercedes-Benz",
+      "model": "S Class",
+      "mileage": 145974,
+      "category": "Cars",
+      "photos": [],
+      "url": "https://sunshineautobrokers.com/legacy/view/6246"
+    },
+    {
       "id": "ss-5531",
       "title": "1996 Mercury Cougar",
       "year": 1996,
@@ -2287,6 +2336,17 @@
       "url": "https://sunshineautobrokers.com/legacy/view/6215"
     },
     {
+      "id": "ss-6177",
+      "title": "2008 Toyota Tacoma",
+      "year": 2008,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "mileage": 197183,
+      "category": "Trucks",
+      "photos": [],
+      "url": "https://sunshineautobrokers.com/legacy/view/6177"
+    },
+    {
       "id": "ss-6176",
       "title": "2009 Toyota Tacoma",
       "year": 2009,
@@ -2382,10 +2442,10 @@
     },
     {
       "id": "ss-6243",
-      "title": "2024 Volkswagen GTI",
+      "title": "2024 Volkswagen Golf GTI SE Leather 2.0T",
       "year": 2024,
       "make": "Volkswagen",
-      "model": "GTI",
+      "model": "Golf GTI SE Leather 2.0T",
       "mileage": 35781,
       "category": "Cars",
       "photos": [
@@ -2498,10 +2558,10 @@
     },
     {
       "id": "ss-6238",
-      "title": "2019 Volvo XC60",
+      "title": "2019 Volvo XC60 T5 Momentum AWD",
       "year": 2019,
       "make": "Volvo",
-      "model": "XC60",
+      "model": "XC60 T5 Momentum AWD",
       "mileage": 94967,
       "category": "Cars",
       "photos": [
