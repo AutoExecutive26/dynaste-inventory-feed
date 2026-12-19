@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:29:48.756467+00:00",
+  "updated_at": "2026-12-19T19:05:50.656860+00:00",
   "count": 89,
   "vehicles": [
     {
@@ -541,6 +541,8 @@
       "mileage": 78211,
       "category": "Sports & Classics",
       "photos": [
+        "https://sunshineautobrokers.com/service/picture/36641/6235/bfed119c1b913cf242f8171362127a5307dc8b2c",
+        "https://sunshineautobrokers.com/service/picture/36641/6235/16700f116d450c84e2d4deef2e37c078b035e183",
         "https://sunshineautobrokers.com/service/picture/36641/6235/3dac4de008c12a1926fda1e99d89ca6bce720718",
         "https://sunshineautobrokers.com/service/picture/36641/6235/43db7b2d03cce7606d31a70670d4ed37784c2b26",
         "https://sunshineautobrokers.com/service/picture/36641/6235/7bae4aef3c1be7d32da2944c6ca3225e1202a04d",
@@ -1263,13 +1265,32 @@
     },
     {
       "id": "ss-6223",
-      "title": "2015 Ford Mustang",
+      "title": "2015 Ford Mustang Coupe",
       "year": 2015,
       "make": "Ford",
-      "model": "Mustang",
+      "model": "Mustang Coupe",
       "mileage": 143011,
       "category": "Sports & Classics",
-      "photos": [],
+      "photos": [
+        "https://sunshineautobrokers.com/service/picture/36641/6223/bd08f59bf0a041018745188885bd441243f51a3a",
+        "https://sunshineautobrokers.com/service/picture/36641/6223/6d16874c036c64ee7304c096e167013e84a5e761",
+        "https://sunshineautobrokers.com/service/picture/36641/6223/74e38fb9601312711f905e6a587d8764a580856a",
+        "https://sunshineautobrokers.com/service/picture/36641/6223/5f620511857fb5d56fbaec317c2af21f000ff938",
+        "https://sunshineautobrokers.com/service/picture/36641/6223/06c3a86cbc7a7ef4f2f78e1165392779351702d5",
+        "https://sunshineautobrokers.com/service/picture/36641/6223/f7aec5b43c984de7335b60ef290911b2121c80a5",
+        "https://sunshineautobrokers.com/service/picture/36641/6223/0324af11bd1e0e7c2e9771549b7e5ec459dd116d",
+        "https://sunshineautobrokers.com/service/picture/36641/6223/c9dc601a2ac833ec6c53abb4d599082e0ae1146b",
+        "https://sunshineautobrokers.com/service/picture/36641/6223/8cb0707d9497c6ded39cb481ebfcc1543d2bc081",
+        "https://sunshineautobrokers.com/service/picture/36641/6223/f6a79eb5ad4705e19bb0fb8b7d36a5938e216df5",
+        "https://sunshineautobrokers.com/service/picture/36641/6223/051a56dfb86ff7eaf7c959c9fb0884f15cca38ef",
+        "https://sunshineautobrokers.com/service/picture/36641/6223/09d3c02a2247095a30f42384c5104f0586a9015b",
+        "https://sunshineautobrokers.com/service/picture/36641/6223/3bdaf84ba7a3ad090ae86a7249d62bba188d0306",
+        "https://sunshineautobrokers.com/service/picture/36641/6223/5b892b254ab640825f61e2255e4668b242bf1cbf",
+        "https://sunshineautobrokers.com/service/picture/36641/6223/3e92b7e6ced1e6c84d746b941eae320021568678",
+        "https://sunshineautobrokers.com/service/picture/36641/6223/32c2278dc6761637a01f5150da12affa1202bef3",
+        "https://sunshineautobrokers.com/service/picture/36641/6223/a67820bb623ab2b17ea08e6f2423792b4e101941",
+        "https://sunshineautobrokers.com/service/picture/36641/6223/836c0a01fc70524ebd64da3f9a62ba416b509427"
+      ],
       "url": "https://sunshineautobrokers.com/legacy/view/6223"
     },
     {
@@ -1778,13 +1799,34 @@
     },
     {
       "id": "ss-6246",
-      "title": "2013 Mercedes-Benz S Class",
+      "title": "2013 Mercedes-Benz S550",
       "year": 2013,
       "make": "Mercedes-Benz",
-      "model": "S Class",
+      "model": "S550",
       "mileage": 145974,
       "category": "Cars",
-      "photos": [],
+      "photos": [
+        "https://sunshineautobrokers.com/service/picture/36641/6246/5681835ad48cc1c006fdc748d38d86d48b4cab76",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/01bc4261ad937362e0eedcf99af537dea82249f5",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/87b9614818adbf24087f71401677c7ae89636fca",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/dab0e165f7b31d4657785c3e3f5c6942490ed59d",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/6bad93021da2a5b541ec001a954bb3064a6960b0",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/c99c0bbe60328cc775b4adfda7dc8bda4800556d",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/af9064e8baa709767bc9d31a307c2eb67029db7c",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/d292b56763b3c43f959561ab7074ad47f3b33730",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/4046f8675bb01580361f11eb236466bbb165ff34",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/ed31f3c6b5d8a869f68a7c78a3b301714311eed3",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/e27697f75242313c287a61735c9baa3b3e17e86f",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/60937005d90c19bd242b4daf8bfe738d2e82d683",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/b5653ea34b262d323d9a4f8c95d98afd8295fca6",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/bb0f95dba1648a2ece60898c02921a91d60388a7",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/7dda62dc7e61e696b04c41b1548eb36f5fc0e81c",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/bc33e748aba291f98f334ce40789a1adf596d10a",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/9549ea5b85e14b6a477c903703bce1c7362ff02a",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/4f3219d2c1bb959c7defa7ef5e9b4b0f27968990",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/414da38c0321a08b5c877790d2d1f70095dd39b7",
+        "https://sunshineautobrokers.com/service/picture/36641/6246/f6b7b7bd3162bba74f4b3a49adc7e91e13d04abd"
+      ],
       "url": "https://sunshineautobrokers.com/legacy/view/6246"
     },
     {
