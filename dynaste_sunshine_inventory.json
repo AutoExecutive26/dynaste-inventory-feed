@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T22:50:33.673761+00:00",
-  "count": 82,
+  "updated_at": "2026-12-29T20:16:51.169728+00:00",
+  "count": 83,
   "vehicles": [
     {
       "id": "ss-6224",
@@ -1228,6 +1228,17 @@
         "https://sunshineautobrokers.com/service/picture/36641/5790/1e75603e54b3f8b00d44512fafc320c79b01a89a"
       ],
       "url": "https://sunshineautobrokers.com/legacy/view/5790"
+    },
+    {
+      "id": "ss-6198",
+      "title": "2019 Honda CR-V",
+      "year": 2019,
+      "make": "Honda",
+      "model": "CR-V",
+      "mileage": 122801,
+      "category": "SUVs",
+      "photos": [],
+      "url": "https://sunshineautobrokers.com/legacy/view/6198"
     },
     {
       "id": "ss-6086",
